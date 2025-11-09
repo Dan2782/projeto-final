@@ -1,118 +1,83 @@
-\# Projeto Final – Projeto ONG
+# Projeto ONG — Entrega Final
 
+Este projeto foi desenvolvido como atividade prática para demonstrar:
+- versionamento profissional com Git/GitHub;
+- utilização da estratégia GitFlow;
+- documentação técnica;
+- acessibilidade WCAG 2.1 nível AA;
+- otimização para produção e deploy.
 
+---
 
-\## 🎯 Objetivo  
+## 🚀 Tecnologias Utilizadas
+- HTML5
+- CSS3
+- JavaScript
+- Git/GitHub
+- GitHub Pages
 
-Este projeto consolida todo o trabalho desenvolvido com foco em versionamento profissional (Git/GitHub), acessibilidade (WCAG 2.1 nível AA), otimização para produção e deploy em ambiente público.
+---
 
+## 🧩 Funcionalidades Implementadas
+- Interface responsiva
+- Navegação por teclado
+- Estrutura semântica completa
+- Contraste adequado
+- Modo de alto contraste
+- Otimização de imagens
+- Minificação de CSS e JS
+
+---
+
+## 🗂️ Estrutura do Projeto
+/
+├── css/
+├── js/
+├── imagens/
+├── index.html
+├── cadastro.html
+├── projetos.html
+└── README.md
 
 
 ---
 
-
-
-\## 🛠 Tecnologias utilizadas  
-
-\- HTML5  
-
-\- CSS3  
-
-\- JavaScript  
-
-\- Git / GitHub (fluxo GitFlow)  
-
-\- GitHub Pages para deploy  
-
-
+## 🔱 GitFlow Utilizado
+- **main** → versão final e estável  
+- **develop** → desenvolvimento contínuo  
+- **feature/*** → novas funcionalidades  
 
 ---
 
-
-
-\## 📁 Estrutura do Projeto  
-
-
-
-
-
----
-
-
-
-\## ♿ Acessibilidade  
-
-\- Navegação por teclado implementada para todos os componentes interativos.  
-
-\- Estrutura semântica de marcação (`<header>`, `<nav>`, `<main>`, `<footer>`, etc.).  
-
-\- Contraste mínimo de 4.5:1 entre texto e fundo.  
-
-\- Suporte para leitores de tela com atributos `alt`, `aria-label` etc.  
-
-\- Versão de alto contraste e modo escuro acessível.  
-
-
+## 🧪 Commits Semânticos
+- `feat:` nova função  
+- `fix:` correção  
+- `docs:` documentação  
+- `perf:` performance  
+- `chore:` tarefas de configuração  
+- `style:` ajustes visuais  
 
 ---
 
-
-
-\## 🚀 Otimização para Produção  
-
-\- CSS, JavaScript e HTML minificados.  
-
-\- Imagens comprimidas para web.  
-
-\- Verificação de performance realizada (ex: Lighthouse, etc.).
-
-
+## 🧵 Issues e Milestones
+Toda a gestão foi realizada com:
+- issues organizadas
+- milestone da entrega final
+- pull requests documentadas
 
 ---
 
+## 🚀 Deploy
+O projeto está disponível em:
 
-
-\## 🌍 Deploy  
-
-O site está disponível em:  
-
-https://dan2782.github.io/projeto-final/
-
-https://dan2782.github.io/projeto-ong/  
-
-
+🔗 **https://dan2782.github.io/projeto-final/**
 
 ---
 
-
-
-\## 📌 Versionamento e Branching (GitFlow)  
-
-\- `main` → branch de produção (versão pública)  
-
-\- `develop` → branch de desenvolvimento contínuo  
-
-\- `feature/…` → branches para novas funcionalidades  
-
-\- Commits organizados com convenção semântica (`feat:`, `fix:`, `docs:`)  
-
-\- Versionamento semântico para releases (ex: `v1.0.0`)  
-
-
+## 📦 Release Final
+A versão final foi gerada seguindo versionamento semântico.
 
 ---
 
-
-
-\## 👤 Autor  
-
-Daniel Ferreira Leite  
-
-https://dan2782.github.io/projeto-final/  
-
-
-
-
-
-
-
+## 👤 Autor
+Daniel Ferreira Leite 
